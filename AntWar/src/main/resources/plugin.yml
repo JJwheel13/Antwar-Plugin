@@ -1,0 +1,46 @@
+name: AntWar
+version: '1.0'
+main: me.JJwheel13.antWar.AntWar
+api-version: '1.21'
+
+commands:
+  AWstart:
+    description: Initialize a game of AntWar
+    usage: /<command>
+    permission: AntWar.command
+    permission-message: "You do not have permission to use this command"
+  AWchangeBarrier:
+    description: Determine if there is a barrier in AntWar
+    usage: /<command> <bool>
+    permission: AntWar.command
+    permission-message: "You do not have permission to use this command"
+  AWchangeOres:
+    description: Change the ore distribution in AntWar
+    usage: /<command> <materialLevel>
+    permission: AntWar.command
+    permission-message: "You do not have permission to use this command"
+  AWchangeTimeLimit:
+    description: Determine if and what is the time-limit in AntWar
+    usage: /<command> <int>
+    permission: AntWar.command
+    permission-message: "You do not have permission to use this command"
+  AWmanagePlayer:
+    description: pre-add and remove a player from a team in AntWar
+    usage: /<command> <player> <option> <team>
+    permission: AntWar.command
+    permission-message: "You do not have permission to use this command"
+  AWchangeQueenHealth:
+    description: change the amount of health queens have in AntWar
+    usage: /<command> <int>
+    permission: AntWar.command
+    permission-message: "You do not have permission to use this command"
+  AWtutorial:
+    description: displays a text guide on how to play AntWar
+    usage: /<command>
+    permission: AntWar.command
+    permission-message: "You do not have permission to use this command"
+
+permissions:
+  AntWar.command:
+    description: Allows use of /AW commands
+    default: op
